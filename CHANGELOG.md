@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/mugnavo/create-cove/compare/v1.4.0...v1.5.0) (2026-12-24)
+
+
+### Miscellaneous Chores
+
+* trigger release 1.5.0 ([87bdac9](https://github.com/mugnavo/create-cove/commit/87bdac9eb05776750db485bd67efc187c6ae7f1e))
+
 ## [1.4.0](https://github.com/mugnavo/create-cove/compare/v1.3.0...v1.4.0) (2026-10-02)
 
 
