@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/mugnavo/create-cove/compare/v1.4.0...v1.5.0) (2026-12-24)
+
+
+### Miscellaneous Chores
+
+* target node 26 ([080ec94](https://github.com/mugnavo/create-cove/commit/080ec944ac816ec3482556b10eb6803f1a4cefe7))
+
 ## [1.4.0](https://github.com/mugnavo/create-cove/compare/v1.3.0...v1.4.0) (2026-10-02)
 
 
